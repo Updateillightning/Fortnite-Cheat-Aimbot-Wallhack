@@ -29,4 +29,4 @@ Ready to get started? Head over to the releases page to download the latest stab
 ## Disclaimer
 
 *This software is provided for educational and informational purposes only. Use of cheats or third-party software in multiplayer games may violate the game's Terms of Service. Use at your own discretion and risk.*
-                                      
+                                       
